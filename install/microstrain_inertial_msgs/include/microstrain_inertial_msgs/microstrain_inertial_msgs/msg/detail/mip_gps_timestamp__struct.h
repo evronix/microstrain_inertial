@@ -1,0 +1,1 @@
+/home/rodel/microstrain_inertial/build/microstrain_inertial_msgs/rosidl_generator_c/microstrain_inertial_msgs/msg/detail/mip_gps_timestamp__struct.h

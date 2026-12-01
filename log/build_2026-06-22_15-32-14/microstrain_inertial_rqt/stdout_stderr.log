@@ -1,0 +1,44 @@
+running develop
+running egg_info
+creating microstrain_inertial_rqt_common/src/microstrain_inertial_rqt.egg-info
+writing microstrain_inertial_rqt_common/src/microstrain_inertial_rqt.egg-info/PKG-INFO
+writing dependency_links to microstrain_inertial_rqt_common/src/microstrain_inertial_rqt.egg-info/dependency_links.txt
+writing requirements to microstrain_inertial_rqt_common/src/microstrain_inertial_rqt.egg-info/requires.txt
+writing top-level names to microstrain_inertial_rqt_common/src/microstrain_inertial_rqt.egg-info/top_level.txt
+writing manifest file 'microstrain_inertial_rqt_common/src/microstrain_inertial_rqt.egg-info/SOURCES.txt'
+reading manifest file 'microstrain_inertial_rqt_common/src/microstrain_inertial_rqt.egg-info/SOURCES.txt'
+writing manifest file 'microstrain_inertial_rqt_common/src/microstrain_inertial_rqt.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/lib/python3.10/site-packages/microstrain-inertial-rqt.egg-link (link to microstrain_inertial_rqt_common/src)
+
+Installed /home/rodel/microstrain_inertial/build/microstrain_inertial_rqt/microstrain_inertial_rqt_common/src
+running symlink_data
+creating /home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/share/ament_index
+creating /home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/share/ament_index/resource_index
+creating /home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/share/ament_index/resource_index/packages
+symbolically linking /home/rodel/microstrain_inertial/build/microstrain_inertial_rqt/resource/microstrain_inertial_rqt -> /home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/share/ament_index/resource_index/packages
+symbolically linking /home/rodel/microstrain_inertial/build/microstrain_inertial_rqt/package.xml -> /home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/share/microstrain_inertial_rqt
+symbolically linking /home/rodel/microstrain_inertial/build/microstrain_inertial_rqt/launch/quickview_launch.py -> /home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/share/microstrain_inertial_rqt
+creating /home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/share/microstrain_inertial_rqt/microstrain_inertial_rqt_common
+symbolically linking /home/rodel/microstrain_inertial/build/microstrain_inertial_rqt/microstrain_inertial_rqt_common/plugin.xml -> /home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/share/microstrain_inertial_rqt/microstrain_inertial_rqt_common
+creating /home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/share/microstrain_inertial_rqt/microstrain_inertial_rqt_common/resource
+symbolically linking /home/rodel/microstrain_inertial/build/microstrain_inertial_rqt/microstrain_inertial_rqt_common/resource/GQ7LED.ui -> /home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/share/microstrain_inertial_rqt/microstrain_inertial_rqt_common/resource
+symbolically linking /home/rodel/microstrain_inertial/build/microstrain_inertial_rqt/microstrain_inertial_rqt_common/resource/quickview.perspective -> /home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/share/microstrain_inertial_rqt/microstrain_inertial_rqt_common/resource
+symbolically linking /home/rodel/microstrain_inertial/build/microstrain_inertial_rqt/microstrain_inertial_rqt_common/resource/SensorData.ui -> /home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/share/microstrain_inertial_rqt/microstrain_inertial_rqt_common/resource
+symbolically linking /home/rodel/microstrain_inertial/build/microstrain_inertial_rqt/microstrain_inertial_rqt_common/resource/GNSSData.ui -> /home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/share/microstrain_inertial_rqt/microstrain_inertial_rqt_common/resource
+symbolically linking /home/rodel/microstrain_inertial/build/microstrain_inertial_rqt/microstrain_inertial_rqt_common/resource/DeviceSelector.ui -> /home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/share/microstrain_inertial_rqt/microstrain_inertial_rqt_common/resource
+symbolically linking /home/rodel/microstrain_inertial/build/microstrain_inertial_rqt/microstrain_inertial_rqt_common/resource/FilterData.ui -> /home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/share/microstrain_inertial_rqt/microstrain_inertial_rqt_common/resource
+symbolically linking /home/rodel/microstrain_inertial/build/microstrain_inertial_rqt/microstrain_inertial_rqt_common/resource/RTKStatus.ui -> /home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/share/microstrain_inertial_rqt/microstrain_inertial_rqt_common/resource
+creating /home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/share/microstrain_inertial_rqt/microstrain_inertial_rqt_common/resource/icons
+symbolically linking /home/rodel/microstrain_inertial/build/microstrain_inertial_rqt/microstrain_inertial_rqt_common/resource/icons/icon-red-checked.png -> /home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/share/microstrain_inertial_rqt/microstrain_inertial_rqt_common/resource/icons
+symbolically linking /home/rodel/microstrain_inertial/build/microstrain_inertial_rqt/microstrain_inertial_rqt_common/resource/icons/icon-blue-unchecked.png -> /home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/share/microstrain_inertial_rqt/microstrain_inertial_rqt_common/resource/icons
+symbolically linking /home/rodel/microstrain_inertial/build/microstrain_inertial_rqt/microstrain_inertial_rqt_common/resource/icons/icon-red-unchecked.png -> /home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/share/microstrain_inertial_rqt/microstrain_inertial_rqt_common/resource/icons
+symbolically linking /home/rodel/microstrain_inertial/build/microstrain_inertial_rqt/microstrain_inertial_rqt_common/resource/icons/icon-grey-checked.png -> /home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/share/microstrain_inertial_rqt/microstrain_inertial_rqt_common/resource/icons
+symbolically linking /home/rodel/microstrain_inertial/build/microstrain_inertial_rqt/microstrain_inertial_rqt_common/resource/icons/icon-blue-checked.png -> /home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/share/microstrain_inertial_rqt/microstrain_inertial_rqt_common/resource/icons
+symbolically linking /home/rodel/microstrain_inertial/build/microstrain_inertial_rqt/microstrain_inertial_rqt_common/resource/icons/icon-yellow-checked.png -> /home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/share/microstrain_inertial_rqt/microstrain_inertial_rqt_common/resource/icons
+symbolically linking /home/rodel/microstrain_inertial/build/microstrain_inertial_rqt/microstrain_inertial_rqt_common/resource/icons/icon-yellow-unchecked.png -> /home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/share/microstrain_inertial_rqt/microstrain_inertial_rqt_common/resource/icons
+symbolically linking /home/rodel/microstrain_inertial/build/microstrain_inertial_rqt/microstrain_inertial_rqt_common/resource/icons/icon-grey-unchecked.png -> /home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/share/microstrain_inertial_rqt/microstrain_inertial_rqt_common/resource/icons
+symbolically linking /home/rodel/microstrain_inertial/build/microstrain_inertial_rqt/microstrain_inertial_rqt_common/resource/icons/icon-teal-checked.png -> /home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/share/microstrain_inertial_rqt/microstrain_inertial_rqt_common/resource/icons
+symbolically linking /home/rodel/microstrain_inertial/build/microstrain_inertial_rqt/microstrain_inertial_rqt_common/resource/icons/icon-teal-unchecked.png -> /home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/share/microstrain_inertial_rqt/microstrain_inertial_rqt_common/resource/icons
+symbolically linking /home/rodel/microstrain_inertial/build/microstrain_inertial_rqt/microstrain_inertial_rqt_common/resource/icons/icon-green-checked.png -> /home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/share/microstrain_inertial_rqt/microstrain_inertial_rqt_common/resource/icons
+symbolically linking /home/rodel/microstrain_inertial/build/microstrain_inertial_rqt/microstrain_inertial_rqt_common/resource/icons/icon-green-unchecked.png -> /home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/share/microstrain_inertial_rqt/microstrain_inertial_rqt_common/resource/icons

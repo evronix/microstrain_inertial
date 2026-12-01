@@ -1,0 +1,15 @@
+[1.355s] Invoking command in '/home/rodel/microstrain_inertial/build/microstrain_inertial_rqt': CMAKE_PREFIX_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs:/home/rodel/microstrain_inertial/install/microstrain_inertial_examples:/home/rodel/microstrain_inertial/install/microstrain_inertial_driver:/home/rodel/microstrain_inertial/install/microstrain_inertial_description PYTHONPATH=/home/rodel/microstrain_inertial/build/microstrain_inertial_rqt/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rodel/microstrain_inertial/build/microstrain_inertial_rqt/build --no-deps symlink_data
+[1.617s] running develop
+[1.810s] running egg_info
+[1.810s] writing microstrain_inertial_rqt_common/src/microstrain_inertial_rqt.egg-info/PKG-INFO
+[1.810s] writing dependency_links to microstrain_inertial_rqt_common/src/microstrain_inertial_rqt.egg-info/dependency_links.txt
+[1.810s] writing requirements to microstrain_inertial_rqt_common/src/microstrain_inertial_rqt.egg-info/requires.txt
+[1.810s] writing top-level names to microstrain_inertial_rqt_common/src/microstrain_inertial_rqt.egg-info/top_level.txt
+[1.812s] reading manifest file 'microstrain_inertial_rqt_common/src/microstrain_inertial_rqt.egg-info/SOURCES.txt'
+[1.813s] writing manifest file 'microstrain_inertial_rqt_common/src/microstrain_inertial_rqt.egg-info/SOURCES.txt'
+[1.814s] running build_ext
+[1.814s] Creating /home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/lib/python3.10/site-packages/microstrain-inertial-rqt.egg-link (link to microstrain_inertial_rqt_common/src)
+[1.815s] 
+[1.815s] Installed /home/rodel/microstrain_inertial/build/microstrain_inertial_rqt/microstrain_inertial_rqt_common/src
+[1.815s] running symlink_data
+[1.840s] Invoked command in '/home/rodel/microstrain_inertial/build/microstrain_inertial_rqt' returned '0': CMAKE_PREFIX_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs:/home/rodel/microstrain_inertial/install/microstrain_inertial_examples:/home/rodel/microstrain_inertial/install/microstrain_inertial_driver:/home/rodel/microstrain_inertial/install/microstrain_inertial_description PYTHONPATH=/home/rodel/microstrain_inertial/build/microstrain_inertial_rqt/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rodel/microstrain_inertial/build/microstrain_inertial_rqt/build --no-deps symlink_data

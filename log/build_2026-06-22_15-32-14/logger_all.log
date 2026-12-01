@@ -1,0 +1,384 @@
+[0.068s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.068s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7332f8a94b80>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7332f8a944f0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7332f8a944f0>>, mixin_verb=('build',))
+[0.197s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.197s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.197s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.197s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.197s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.197s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.197s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/rodel/microstrain_inertial'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(microstrain_inertial_description) by extensions ['ignore', 'ignore_ament_install']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(microstrain_inertial_description) by extension 'ignore'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(microstrain_inertial_description) by extension 'ignore_ament_install'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(microstrain_inertial_description) by extensions ['colcon_pkg']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(microstrain_inertial_description) by extension 'colcon_pkg'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(microstrain_inertial_description) by extensions ['colcon_meta']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(microstrain_inertial_description) by extension 'colcon_meta'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(microstrain_inertial_description) by extensions ['ros']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(microstrain_inertial_description) by extension 'ros'
+[0.211s] DEBUG:colcon.colcon_core.package_identification:Package 'microstrain_inertial_description' with type 'ros.ament_cmake' and name 'microstrain_inertial_description'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(microstrain_inertial_driver) by extensions ['ignore', 'ignore_ament_install']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(microstrain_inertial_driver) by extension 'ignore'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(microstrain_inertial_driver) by extension 'ignore_ament_install'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(microstrain_inertial_driver) by extensions ['colcon_pkg']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(microstrain_inertial_driver) by extension 'colcon_pkg'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(microstrain_inertial_driver) by extensions ['colcon_meta']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(microstrain_inertial_driver) by extension 'colcon_meta'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(microstrain_inertial_driver) by extensions ['ros']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(microstrain_inertial_driver) by extension 'ros'
+[0.212s] DEBUG:colcon.colcon_core.package_identification:Package 'microstrain_inertial_driver' with type 'ros.ament_cmake' and name 'microstrain_inertial_driver'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(microstrain_inertial_examples) by extensions ['ignore', 'ignore_ament_install']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(microstrain_inertial_examples) by extension 'ignore'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(microstrain_inertial_examples) by extension 'ignore_ament_install'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(microstrain_inertial_examples) by extensions ['colcon_pkg']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(microstrain_inertial_examples) by extension 'colcon_pkg'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(microstrain_inertial_examples) by extensions ['colcon_meta']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(microstrain_inertial_examples) by extension 'colcon_meta'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(microstrain_inertial_examples) by extensions ['ros']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(microstrain_inertial_examples) by extension 'ros'
+[0.213s] DEBUG:colcon.colcon_core.package_identification:Package 'microstrain_inertial_examples' with type 'ros.ament_cmake' and name 'microstrain_inertial_examples'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(microstrain_inertial_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(microstrain_inertial_msgs) by extension 'ignore'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(microstrain_inertial_msgs) by extension 'ignore_ament_install'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(microstrain_inertial_msgs) by extensions ['colcon_pkg']
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(microstrain_inertial_msgs) by extension 'colcon_pkg'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(microstrain_inertial_msgs) by extensions ['colcon_meta']
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(microstrain_inertial_msgs) by extension 'colcon_meta'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(microstrain_inertial_msgs) by extensions ['ros']
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(microstrain_inertial_msgs) by extension 'ros'
+[0.214s] DEBUG:colcon.colcon_core.package_identification:Package 'microstrain_inertial_msgs' with type 'ros.ament_cmake' and name 'microstrain_inertial_msgs'
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(microstrain_inertial_rqt) by extensions ['ignore', 'ignore_ament_install']
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(microstrain_inertial_rqt) by extension 'ignore'
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(microstrain_inertial_rqt) by extension 'ignore_ament_install'
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(microstrain_inertial_rqt) by extensions ['colcon_pkg']
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(microstrain_inertial_rqt) by extension 'colcon_pkg'
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(microstrain_inertial_rqt) by extensions ['colcon_meta']
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(microstrain_inertial_rqt) by extension 'colcon_meta'
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(microstrain_inertial_rqt) by extensions ['ros']
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(microstrain_inertial_rqt) by extension 'ros'
+[0.214s] DEBUG:colcon.colcon_core.package_identification:Package 'microstrain_inertial_rqt' with type 'ros.ament_python' and name 'microstrain_inertial_rqt'
+[0.214s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.214s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.214s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.214s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.214s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.227s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.227s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.229s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 489 installed packages in /opt/ros/humble
+[0.231s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'microstrain_inertial_description' build argument 'cmake_args' from command line to 'None'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'microstrain_inertial_description' build argument 'cmake_target' from command line to 'None'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'microstrain_inertial_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'microstrain_inertial_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'microstrain_inertial_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'microstrain_inertial_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'microstrain_inertial_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'microstrain_inertial_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'microstrain_inertial_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.266s] DEBUG:colcon.colcon_core.verb:Building package 'microstrain_inertial_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rodel/microstrain_inertial/build/microstrain_inertial_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rodel/microstrain_inertial/install/microstrain_inertial_description', 'merge_install': False, 'path': '/home/rodel/microstrain_inertial/microstrain_inertial_description', 'symlink_install': True, 'test_result_base': None}
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'microstrain_inertial_msgs' build argument 'cmake_args' from command line to 'None'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'microstrain_inertial_msgs' build argument 'cmake_target' from command line to 'None'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'microstrain_inertial_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'microstrain_inertial_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'microstrain_inertial_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'microstrain_inertial_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'microstrain_inertial_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'microstrain_inertial_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'microstrain_inertial_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.266s] DEBUG:colcon.colcon_core.verb:Building package 'microstrain_inertial_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rodel/microstrain_inertial/build/microstrain_inertial_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs', 'merge_install': False, 'path': '/home/rodel/microstrain_inertial/microstrain_inertial_msgs', 'symlink_install': True, 'test_result_base': None}
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'microstrain_inertial_driver' build argument 'cmake_args' from command line to 'None'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'microstrain_inertial_driver' build argument 'cmake_target' from command line to 'None'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'microstrain_inertial_driver' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'microstrain_inertial_driver' build argument 'cmake_clean_cache' from command line to 'False'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'microstrain_inertial_driver' build argument 'cmake_clean_first' from command line to 'False'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'microstrain_inertial_driver' build argument 'cmake_force_configure' from command line to 'False'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'microstrain_inertial_driver' build argument 'ament_cmake_args' from command line to 'None'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'microstrain_inertial_driver' build argument 'catkin_cmake_args' from command line to 'None'
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'microstrain_inertial_driver' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.267s] DEBUG:colcon.colcon_core.verb:Building package 'microstrain_inertial_driver' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rodel/microstrain_inertial/build/microstrain_inertial_driver', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rodel/microstrain_inertial/install/microstrain_inertial_driver', 'merge_install': False, 'path': '/home/rodel/microstrain_inertial/microstrain_inertial_driver', 'symlink_install': True, 'test_result_base': None}
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'microstrain_inertial_rqt' build argument 'cmake_args' from command line to 'None'
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'microstrain_inertial_rqt' build argument 'cmake_target' from command line to 'None'
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'microstrain_inertial_rqt' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'microstrain_inertial_rqt' build argument 'cmake_clean_cache' from command line to 'False'
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'microstrain_inertial_rqt' build argument 'cmake_clean_first' from command line to 'False'
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'microstrain_inertial_rqt' build argument 'cmake_force_configure' from command line to 'False'
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'microstrain_inertial_rqt' build argument 'ament_cmake_args' from command line to 'None'
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'microstrain_inertial_rqt' build argument 'catkin_cmake_args' from command line to 'None'
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'microstrain_inertial_rqt' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.267s] DEBUG:colcon.colcon_core.verb:Building package 'microstrain_inertial_rqt' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rodel/microstrain_inertial/build/microstrain_inertial_rqt', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rodel/microstrain_inertial/install/microstrain_inertial_rqt', 'merge_install': False, 'path': '/home/rodel/microstrain_inertial/microstrain_inertial_rqt', 'symlink_install': True, 'test_result_base': None}
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'microstrain_inertial_examples' build argument 'cmake_args' from command line to 'None'
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'microstrain_inertial_examples' build argument 'cmake_target' from command line to 'None'
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'microstrain_inertial_examples' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'microstrain_inertial_examples' build argument 'cmake_clean_cache' from command line to 'False'
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'microstrain_inertial_examples' build argument 'cmake_clean_first' from command line to 'False'
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'microstrain_inertial_examples' build argument 'cmake_force_configure' from command line to 'False'
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'microstrain_inertial_examples' build argument 'ament_cmake_args' from command line to 'None'
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'microstrain_inertial_examples' build argument 'catkin_cmake_args' from command line to 'None'
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'microstrain_inertial_examples' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.267s] DEBUG:colcon.colcon_core.verb:Building package 'microstrain_inertial_examples' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/rodel/microstrain_inertial/build/microstrain_inertial_examples', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/rodel/microstrain_inertial/install/microstrain_inertial_examples', 'merge_install': False, 'path': '/home/rodel/microstrain_inertial/microstrain_inertial_examples', 'symlink_install': True, 'test_result_base': None}
+[0.267s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.268s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.268s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/rodel/microstrain_inertial/microstrain_inertial_msgs' with build type 'ament_cmake'
+[0.268s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/rodel/microstrain_inertial/microstrain_inertial_msgs'
+[0.269s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.269s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.269s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.272s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/rodel/microstrain_inertial/microstrain_inertial_description' with build type 'ament_cmake'
+[0.272s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/rodel/microstrain_inertial/microstrain_inertial_description'
+[0.272s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.272s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.277s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rodel/microstrain_inertial/build/microstrain_inertial_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/rodel/microstrain_inertial/microstrain_inertial_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs
+[0.278s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rodel/microstrain_inertial/build/microstrain_inertial_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/rodel/microstrain_inertial/microstrain_inertial_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rodel/microstrain_inertial/install/microstrain_inertial_description
+[0.657s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rodel/microstrain_inertial/build/microstrain_inertial_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/rodel/microstrain_inertial/microstrain_inertial_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rodel/microstrain_inertial/install/microstrain_inertial_description
+[0.658s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rodel/microstrain_inertial/build/microstrain_inertial_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rodel/microstrain_inertial/build/microstrain_inertial_description -- -j16 -l16
+[0.681s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rodel/microstrain_inertial/build/microstrain_inertial_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rodel/microstrain_inertial/build/microstrain_inertial_description -- -j16 -l16
+[0.686s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rodel/microstrain_inertial/build/microstrain_inertial_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rodel/microstrain_inertial/build/microstrain_inertial_description
+[0.836s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(microstrain_inertial_description)
+[0.837s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rodel/microstrain_inertial/build/microstrain_inertial_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rodel/microstrain_inertial/build/microstrain_inertial_description
+[0.838s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_description' for CMake module files
+[0.838s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_description' for CMake config files
+[0.839s] Level 1:colcon.colcon_core.shell:create_environment_hook('microstrain_inertial_description', 'cmake_prefix_path')
+[0.839s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/microstrain_inertial_description/hook/cmake_prefix_path.ps1'
+[0.839s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/microstrain_inertial_description/hook/cmake_prefix_path.dsv'
+[0.839s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/microstrain_inertial_description/hook/cmake_prefix_path.sh'
+[0.840s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_description/bin'
+[0.840s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_description/lib/pkgconfig/microstrain_inertial_description.pc'
+[0.840s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_description/lib/python3.10/site-packages'
+[0.840s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_description/bin'
+[0.841s] INFO:colcon.colcon_core.shell:Creating package script '/home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/microstrain_inertial_description/package.ps1'
+[0.841s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/microstrain_inertial_description/package.dsv'
+[0.842s] INFO:colcon.colcon_core.shell:Creating package script '/home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/microstrain_inertial_description/package.sh'
+[0.842s] INFO:colcon.colcon_core.shell:Creating package script '/home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/microstrain_inertial_description/package.bash'
+[0.842s] INFO:colcon.colcon_core.shell:Creating package script '/home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/microstrain_inertial_description/package.zsh'
+[0.843s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/colcon-core/packages/microstrain_inertial_description)
+[0.843s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(microstrain_inertial_description)
+[0.843s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_description' for CMake module files
+[0.844s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_description' for CMake config files
+[0.844s] Level 1:colcon.colcon_core.shell:create_environment_hook('microstrain_inertial_description', 'cmake_prefix_path')
+[0.844s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/microstrain_inertial_description/hook/cmake_prefix_path.ps1'
+[0.844s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/microstrain_inertial_description/hook/cmake_prefix_path.dsv'
+[0.844s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/microstrain_inertial_description/hook/cmake_prefix_path.sh'
+[0.845s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_description/bin'
+[0.845s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_description/lib/pkgconfig/microstrain_inertial_description.pc'
+[0.845s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_description/lib/python3.10/site-packages'
+[0.845s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_description/bin'
+[0.845s] INFO:colcon.colcon_core.shell:Creating package script '/home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/microstrain_inertial_description/package.ps1'
+[0.845s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/microstrain_inertial_description/package.dsv'
+[0.846s] INFO:colcon.colcon_core.shell:Creating package script '/home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/microstrain_inertial_description/package.sh'
+[0.846s] INFO:colcon.colcon_core.shell:Creating package script '/home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/microstrain_inertial_description/package.bash'
+[0.846s] INFO:colcon.colcon_core.shell:Creating package script '/home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/microstrain_inertial_description/package.zsh'
+[0.846s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/colcon-core/packages/microstrain_inertial_description)
+[1.615s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rodel/microstrain_inertial/build/microstrain_inertial_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/rodel/microstrain_inertial/microstrain_inertial_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs
+[1.616s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rodel/microstrain_inertial/build/microstrain_inertial_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rodel/microstrain_inertial/build/microstrain_inertial_msgs -- -j16 -l16
+[20.335s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rodel/microstrain_inertial/build/microstrain_inertial_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/rodel/microstrain_inertial/build/microstrain_inertial_msgs -- -j16 -l16
+[20.335s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rodel/microstrain_inertial/build/microstrain_inertial_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rodel/microstrain_inertial/build/microstrain_inertial_msgs
+[23.321s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(microstrain_inertial_msgs)
+[23.321s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs' for CMake module files
+[23.322s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rodel/microstrain_inertial/build/microstrain_inertial_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/rodel/microstrain_inertial/build/microstrain_inertial_msgs
+[23.322s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs' for CMake config files
+[23.322s] Level 1:colcon.colcon_core.shell:create_environment_hook('microstrain_inertial_msgs', 'cmake_prefix_path')
+[23.323s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/share/microstrain_inertial_msgs/hook/cmake_prefix_path.ps1'
+[23.323s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/share/microstrain_inertial_msgs/hook/cmake_prefix_path.dsv'
+[23.323s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/share/microstrain_inertial_msgs/hook/cmake_prefix_path.sh'
+[23.323s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/lib'
+[23.323s] Level 1:colcon.colcon_core.shell:create_environment_hook('microstrain_inertial_msgs', 'ld_library_path_lib')
+[23.324s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/share/microstrain_inertial_msgs/hook/ld_library_path_lib.ps1'
+[23.324s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/share/microstrain_inertial_msgs/hook/ld_library_path_lib.dsv'
+[23.324s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/share/microstrain_inertial_msgs/hook/ld_library_path_lib.sh'
+[23.324s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/bin'
+[23.324s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/lib/pkgconfig/microstrain_inertial_msgs.pc'
+[23.324s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/lib/python3.10/site-packages'
+[23.325s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/bin'
+[23.325s] INFO:colcon.colcon_core.shell:Creating package script '/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/share/microstrain_inertial_msgs/package.ps1'
+[23.325s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/share/microstrain_inertial_msgs/package.dsv'
+[23.325s] INFO:colcon.colcon_core.shell:Creating package script '/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/share/microstrain_inertial_msgs/package.sh'
+[23.326s] INFO:colcon.colcon_core.shell:Creating package script '/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/share/microstrain_inertial_msgs/package.bash'
+[23.326s] INFO:colcon.colcon_core.shell:Creating package script '/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/share/microstrain_inertial_msgs/package.zsh'
+[23.326s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/share/colcon-core/packages/microstrain_inertial_msgs)
+[23.326s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(microstrain_inertial_msgs)
+[23.326s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs' for CMake module files
+[23.327s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs' for CMake config files
+[23.327s] Level 1:colcon.colcon_core.shell:create_environment_hook('microstrain_inertial_msgs', 'cmake_prefix_path')
+[23.327s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/share/microstrain_inertial_msgs/hook/cmake_prefix_path.ps1'
+[23.327s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/share/microstrain_inertial_msgs/hook/cmake_prefix_path.dsv'
+[23.328s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/share/microstrain_inertial_msgs/hook/cmake_prefix_path.sh'
+[23.328s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/lib'
+[23.328s] Level 1:colcon.colcon_core.shell:create_environment_hook('microstrain_inertial_msgs', 'ld_library_path_lib')
+[23.328s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/share/microstrain_inertial_msgs/hook/ld_library_path_lib.ps1'
+[23.328s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/share/microstrain_inertial_msgs/hook/ld_library_path_lib.dsv'
+[23.328s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/share/microstrain_inertial_msgs/hook/ld_library_path_lib.sh'
+[23.329s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/bin'
+[23.329s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/lib/pkgconfig/microstrain_inertial_msgs.pc'
+[23.329s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/lib/python3.10/site-packages'
+[23.329s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/bin'
+[23.329s] INFO:colcon.colcon_core.shell:Creating package script '/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/share/microstrain_inertial_msgs/package.ps1'
+[23.329s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/share/microstrain_inertial_msgs/package.dsv'
+[23.330s] INFO:colcon.colcon_core.shell:Creating package script '/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/share/microstrain_inertial_msgs/package.sh'
+[23.330s] INFO:colcon.colcon_core.shell:Creating package script '/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/share/microstrain_inertial_msgs/package.bash'
+[23.330s] INFO:colcon.colcon_core.shell:Creating package script '/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/share/microstrain_inertial_msgs/package.zsh'
+[23.330s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/share/colcon-core/packages/microstrain_inertial_msgs)
+[23.331s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/rodel/microstrain_inertial/microstrain_inertial_driver' with build type 'ament_cmake'
+[23.331s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/rodel/microstrain_inertial/microstrain_inertial_driver'
+[23.331s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[23.331s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[23.333s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/rodel/microstrain_inertial/microstrain_inertial_rqt' with build type 'ament_python'
+[23.333s] Level 1:colcon.colcon_core.shell:create_environment_hook('microstrain_inertial_rqt', 'ament_prefix_path')
+[23.333s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/share/microstrain_inertial_rqt/hook/ament_prefix_path.ps1'
+[23.334s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/share/microstrain_inertial_rqt/hook/ament_prefix_path.dsv'
+[23.334s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/share/microstrain_inertial_rqt/hook/ament_prefix_path.sh'
+[23.334s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[23.334s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[23.338s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rodel/microstrain_inertial/build/microstrain_inertial_driver': AMENT_PREFIX_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/rodel/microstrain_inertial/microstrain_inertial_driver -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rodel/microstrain_inertial/install/microstrain_inertial_driver
+[23.530s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/rodel/microstrain_inertial/microstrain_inertial_rqt'
+[23.531s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[23.531s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[23.795s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rodel/microstrain_inertial/build/microstrain_inertial_rqt': AMENT_PREFIX_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs LD_LIBRARY_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rodel/microstrain_inertial/build/microstrain_inertial_rqt/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/lib/python3.10/site-packages:/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rodel/microstrain_inertial/build/microstrain_inertial_rqt/build --no-deps symlink_data
+[24.131s] Level 1:colcon.colcon_core.shell:create_environment_hook('microstrain_inertial_rqt', 'pythonpath_develop')
+[24.132s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rodel/microstrain_inertial/build/microstrain_inertial_rqt' returned '0': AMENT_PREFIX_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs LD_LIBRARY_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rodel/microstrain_inertial/build/microstrain_inertial_rqt/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/lib/python3.10/site-packages:/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rodel/microstrain_inertial/build/microstrain_inertial_rqt/build --no-deps symlink_data
+[24.132s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rodel/microstrain_inertial/build/microstrain_inertial_rqt/microstrain_inertial_rqt_common/src/share/microstrain_inertial_rqt/hook/pythonpath_develop.ps1'
+[24.132s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rodel/microstrain_inertial/build/microstrain_inertial_rqt/microstrain_inertial_rqt_common/src/share/microstrain_inertial_rqt/hook/pythonpath_develop.dsv'
+[24.133s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rodel/microstrain_inertial/build/microstrain_inertial_rqt/microstrain_inertial_rqt_common/src/share/microstrain_inertial_rqt/hook/pythonpath_develop.sh'
+[24.133s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_rqt' for CMake module files
+[24.133s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_rqt' for CMake config files
+[24.133s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/lib'
+[24.133s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/bin'
+[24.134s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/lib/pkgconfig/microstrain_inertial_rqt.pc'
+[24.134s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/lib/python3.10/site-packages'
+[24.134s] Level 1:colcon.colcon_core.shell:create_environment_hook('microstrain_inertial_rqt', 'pythonpath')
+[24.134s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/share/microstrain_inertial_rqt/hook/pythonpath.ps1'
+[24.134s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/share/microstrain_inertial_rqt/hook/pythonpath.dsv'
+[24.134s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/share/microstrain_inertial_rqt/hook/pythonpath.sh'
+[24.135s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/bin'
+[24.135s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(microstrain_inertial_rqt)
+[24.135s] INFO:colcon.colcon_core.shell:Creating package script '/home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/share/microstrain_inertial_rqt/package.ps1'
+[24.135s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/share/microstrain_inertial_rqt/package.dsv'
+[24.135s] INFO:colcon.colcon_core.shell:Creating package script '/home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/share/microstrain_inertial_rqt/package.sh'
+[24.136s] INFO:colcon.colcon_core.shell:Creating package script '/home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/share/microstrain_inertial_rqt/package.bash'
+[24.136s] INFO:colcon.colcon_core.shell:Creating package script '/home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/share/microstrain_inertial_rqt/package.zsh'
+[24.136s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/rodel/microstrain_inertial/install/microstrain_inertial_rqt/share/colcon-core/packages/microstrain_inertial_rqt)
+[24.349s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rodel/microstrain_inertial/build/microstrain_inertial_driver' returned '0': AMENT_PREFIX_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/rodel/microstrain_inertial/microstrain_inertial_driver -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rodel/microstrain_inertial/install/microstrain_inertial_driver
+[24.350s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rodel/microstrain_inertial/build/microstrain_inertial_driver': AMENT_PREFIX_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/rodel/microstrain_inertial/build/microstrain_inertial_driver -- -j16 -l16
+[71.435s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rodel/microstrain_inertial/build/microstrain_inertial_driver' returned '0': AMENT_PREFIX_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/rodel/microstrain_inertial/build/microstrain_inertial_driver -- -j16 -l16
+[71.436s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rodel/microstrain_inertial/build/microstrain_inertial_driver': AMENT_PREFIX_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/rodel/microstrain_inertial/build/microstrain_inertial_driver
+[71.547s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(microstrain_inertial_driver)
+[71.547s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_driver' for CMake module files
+[71.548s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rodel/microstrain_inertial/build/microstrain_inertial_driver' returned '0': AMENT_PREFIX_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/rodel/microstrain_inertial/build/microstrain_inertial_driver
+[71.548s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_driver' for CMake config files
+[71.548s] Level 1:colcon.colcon_core.shell:create_environment_hook('microstrain_inertial_driver', 'cmake_prefix_path')
+[71.549s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rodel/microstrain_inertial/install/microstrain_inertial_driver/share/microstrain_inertial_driver/hook/cmake_prefix_path.ps1'
+[71.549s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rodel/microstrain_inertial/install/microstrain_inertial_driver/share/microstrain_inertial_driver/hook/cmake_prefix_path.dsv'
+[71.549s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rodel/microstrain_inertial/install/microstrain_inertial_driver/share/microstrain_inertial_driver/hook/cmake_prefix_path.sh'
+[71.549s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_driver/lib'
+[71.549s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_driver/bin'
+[71.549s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_driver/lib/pkgconfig/microstrain_inertial_driver.pc'
+[71.550s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_driver/lib/python3.10/site-packages'
+[71.550s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_driver/bin'
+[71.550s] INFO:colcon.colcon_core.shell:Creating package script '/home/rodel/microstrain_inertial/install/microstrain_inertial_driver/share/microstrain_inertial_driver/package.ps1'
+[71.550s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/rodel/microstrain_inertial/install/microstrain_inertial_driver/share/microstrain_inertial_driver/package.dsv'
+[71.551s] INFO:colcon.colcon_core.shell:Creating package script '/home/rodel/microstrain_inertial/install/microstrain_inertial_driver/share/microstrain_inertial_driver/package.sh'
+[71.551s] INFO:colcon.colcon_core.shell:Creating package script '/home/rodel/microstrain_inertial/install/microstrain_inertial_driver/share/microstrain_inertial_driver/package.bash'
+[71.551s] INFO:colcon.colcon_core.shell:Creating package script '/home/rodel/microstrain_inertial/install/microstrain_inertial_driver/share/microstrain_inertial_driver/package.zsh'
+[71.551s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/rodel/microstrain_inertial/install/microstrain_inertial_driver/share/colcon-core/packages/microstrain_inertial_driver)
+[71.551s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(microstrain_inertial_driver)
+[71.552s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_driver' for CMake module files
+[71.552s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_driver' for CMake config files
+[71.552s] Level 1:colcon.colcon_core.shell:create_environment_hook('microstrain_inertial_driver', 'cmake_prefix_path')
+[71.552s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rodel/microstrain_inertial/install/microstrain_inertial_driver/share/microstrain_inertial_driver/hook/cmake_prefix_path.ps1'
+[71.552s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rodel/microstrain_inertial/install/microstrain_inertial_driver/share/microstrain_inertial_driver/hook/cmake_prefix_path.dsv'
+[71.553s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rodel/microstrain_inertial/install/microstrain_inertial_driver/share/microstrain_inertial_driver/hook/cmake_prefix_path.sh'
+[71.553s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_driver/lib'
+[71.553s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_driver/bin'
+[71.553s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_driver/lib/pkgconfig/microstrain_inertial_driver.pc'
+[71.553s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_driver/lib/python3.10/site-packages'
+[71.553s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_driver/bin'
+[71.553s] INFO:colcon.colcon_core.shell:Creating package script '/home/rodel/microstrain_inertial/install/microstrain_inertial_driver/share/microstrain_inertial_driver/package.ps1'
+[71.554s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/rodel/microstrain_inertial/install/microstrain_inertial_driver/share/microstrain_inertial_driver/package.dsv'
+[71.554s] INFO:colcon.colcon_core.shell:Creating package script '/home/rodel/microstrain_inertial/install/microstrain_inertial_driver/share/microstrain_inertial_driver/package.sh'
+[71.554s] INFO:colcon.colcon_core.shell:Creating package script '/home/rodel/microstrain_inertial/install/microstrain_inertial_driver/share/microstrain_inertial_driver/package.bash'
+[71.555s] INFO:colcon.colcon_core.shell:Creating package script '/home/rodel/microstrain_inertial/install/microstrain_inertial_driver/share/microstrain_inertial_driver/package.zsh'
+[71.555s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/rodel/microstrain_inertial/install/microstrain_inertial_driver/share/colcon-core/packages/microstrain_inertial_driver)
+[71.555s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/rodel/microstrain_inertial/microstrain_inertial_examples' with build type 'ament_cmake'
+[71.555s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/rodel/microstrain_inertial/microstrain_inertial_examples'
+[71.555s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[71.555s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[71.561s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rodel/microstrain_inertial/build/microstrain_inertial_examples': AMENT_PREFIX_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_driver:/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_driver:/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/rodel/microstrain_inertial/microstrain_inertial_examples -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rodel/microstrain_inertial/install/microstrain_inertial_examples
+[71.988s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rodel/microstrain_inertial/build/microstrain_inertial_examples' returned '0': AMENT_PREFIX_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_driver:/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_driver:/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/rodel/microstrain_inertial/microstrain_inertial_examples -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/rodel/microstrain_inertial/install/microstrain_inertial_examples
+[71.989s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rodel/microstrain_inertial/build/microstrain_inertial_examples': AMENT_PREFIX_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_driver:/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_driver:/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/rodel/microstrain_inertial/build/microstrain_inertial_examples -- -j16 -l16
+[72.016s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rodel/microstrain_inertial/build/microstrain_inertial_examples' returned '0': AMENT_PREFIX_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_driver:/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_driver:/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/rodel/microstrain_inertial/build/microstrain_inertial_examples -- -j16 -l16
+[72.017s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/rodel/microstrain_inertial/build/microstrain_inertial_examples': AMENT_PREFIX_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_driver:/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_driver:/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/rodel/microstrain_inertial/build/microstrain_inertial_examples
+[72.247s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(microstrain_inertial_examples)
+[72.247s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_examples' for CMake module files
+[72.248s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/rodel/microstrain_inertial/build/microstrain_inertial_examples' returned '0': AMENT_PREFIX_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_driver:/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_driver:/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/rodel/microstrain_inertial/build/microstrain_inertial_examples
+[72.248s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_examples' for CMake config files
+[72.248s] Level 1:colcon.colcon_core.shell:create_environment_hook('microstrain_inertial_examples', 'cmake_prefix_path')
+[72.248s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rodel/microstrain_inertial/install/microstrain_inertial_examples/share/microstrain_inertial_examples/hook/cmake_prefix_path.ps1'
+[72.249s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rodel/microstrain_inertial/install/microstrain_inertial_examples/share/microstrain_inertial_examples/hook/cmake_prefix_path.dsv'
+[72.249s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rodel/microstrain_inertial/install/microstrain_inertial_examples/share/microstrain_inertial_examples/hook/cmake_prefix_path.sh'
+[72.249s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_examples/bin'
+[72.249s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_examples/lib/pkgconfig/microstrain_inertial_examples.pc'
+[72.250s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_examples/lib/python3.10/site-packages'
+[72.250s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_examples/bin'
+[72.250s] INFO:colcon.colcon_core.shell:Creating package script '/home/rodel/microstrain_inertial/install/microstrain_inertial_examples/share/microstrain_inertial_examples/package.ps1'
+[72.250s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/rodel/microstrain_inertial/install/microstrain_inertial_examples/share/microstrain_inertial_examples/package.dsv'
+[72.251s] INFO:colcon.colcon_core.shell:Creating package script '/home/rodel/microstrain_inertial/install/microstrain_inertial_examples/share/microstrain_inertial_examples/package.sh'
+[72.251s] INFO:colcon.colcon_core.shell:Creating package script '/home/rodel/microstrain_inertial/install/microstrain_inertial_examples/share/microstrain_inertial_examples/package.bash'
+[72.251s] INFO:colcon.colcon_core.shell:Creating package script '/home/rodel/microstrain_inertial/install/microstrain_inertial_examples/share/microstrain_inertial_examples/package.zsh'
+[72.251s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/rodel/microstrain_inertial/install/microstrain_inertial_examples/share/colcon-core/packages/microstrain_inertial_examples)
+[72.252s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(microstrain_inertial_examples)
+[72.252s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_examples' for CMake module files
+[72.252s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_examples' for CMake config files
+[72.252s] Level 1:colcon.colcon_core.shell:create_environment_hook('microstrain_inertial_examples', 'cmake_prefix_path')
+[72.252s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rodel/microstrain_inertial/install/microstrain_inertial_examples/share/microstrain_inertial_examples/hook/cmake_prefix_path.ps1'
+[72.253s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/rodel/microstrain_inertial/install/microstrain_inertial_examples/share/microstrain_inertial_examples/hook/cmake_prefix_path.dsv'
+[72.253s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/rodel/microstrain_inertial/install/microstrain_inertial_examples/share/microstrain_inertial_examples/hook/cmake_prefix_path.sh'
+[72.253s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_examples/bin'
+[72.253s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_examples/lib/pkgconfig/microstrain_inertial_examples.pc'
+[72.253s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_examples/lib/python3.10/site-packages'
+[72.254s] Level 1:colcon.colcon_core.environment:checking '/home/rodel/microstrain_inertial/install/microstrain_inertial_examples/bin'
+[72.254s] INFO:colcon.colcon_core.shell:Creating package script '/home/rodel/microstrain_inertial/install/microstrain_inertial_examples/share/microstrain_inertial_examples/package.ps1'
+[72.254s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/rodel/microstrain_inertial/install/microstrain_inertial_examples/share/microstrain_inertial_examples/package.dsv'
+[72.255s] INFO:colcon.colcon_core.shell:Creating package script '/home/rodel/microstrain_inertial/install/microstrain_inertial_examples/share/microstrain_inertial_examples/package.sh'
+[72.255s] INFO:colcon.colcon_core.shell:Creating package script '/home/rodel/microstrain_inertial/install/microstrain_inertial_examples/share/microstrain_inertial_examples/package.bash'
+[72.255s] INFO:colcon.colcon_core.shell:Creating package script '/home/rodel/microstrain_inertial/install/microstrain_inertial_examples/share/microstrain_inertial_examples/package.zsh'
+[72.255s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/rodel/microstrain_inertial/install/microstrain_inertial_examples/share/colcon-core/packages/microstrain_inertial_examples)
+[72.255s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[72.256s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[72.256s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[72.256s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[72.260s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[72.260s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[72.260s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[72.271s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[72.272s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/rodel/microstrain_inertial/install/local_setup.ps1'
+[72.273s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/rodel/microstrain_inertial/install/_local_setup_util_ps1.py'
+[72.275s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/rodel/microstrain_inertial/install/setup.ps1'
+[72.276s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/rodel/microstrain_inertial/install/local_setup.sh'
+[72.276s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/rodel/microstrain_inertial/install/_local_setup_util_sh.py'
+[72.277s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/rodel/microstrain_inertial/install/setup.sh'
+[72.278s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/rodel/microstrain_inertial/install/local_setup.bash'
+[72.279s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/rodel/microstrain_inertial/install/setup.bash'
+[72.280s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/rodel/microstrain_inertial/install/local_setup.zsh'
+[72.280s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/rodel/microstrain_inertial/install/setup.zsh'

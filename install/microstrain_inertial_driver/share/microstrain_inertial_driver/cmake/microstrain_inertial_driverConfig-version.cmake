@@ -1,0 +1,1 @@
+/home/rodel/microstrain_inertial/build/microstrain_inertial_driver/ament_cmake_core/microstrain_inertial_driverConfig-version.cmake

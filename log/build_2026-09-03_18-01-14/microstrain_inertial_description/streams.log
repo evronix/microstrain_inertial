@@ -1,0 +1,37 @@
+[0.014s] Invoking command in '/home/rodel/microstrain_inertial/build/microstrain_inertial_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rodel/microstrain_inertial/install/microstrain_inertial_rqt:/home/rodel/pipe_robot_ws/install/pipe_ui:/home/rodel/pipe_robot_ws/install/pipe_bringup:/home/rodel/pipe_robot_ws/install/pipe_viz:/home/rodel/pipe_robot_ws/install/pipe_rl:/home/rodel/pipe_robot_ws/install/pipe_can:/opt/ros/humble /usr/bin/cmake --build /home/rodel/microstrain_inertial/build/microstrain_inertial_description -- -j16 -l16
+[0.047s] Invoked command in '/home/rodel/microstrain_inertial/build/microstrain_inertial_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rodel/microstrain_inertial/install/microstrain_inertial_rqt:/home/rodel/pipe_robot_ws/install/pipe_ui:/home/rodel/pipe_robot_ws/install/pipe_bringup:/home/rodel/pipe_robot_ws/install/pipe_viz:/home/rodel/pipe_robot_ws/install/pipe_rl:/home/rodel/pipe_robot_ws/install/pipe_can:/opt/ros/humble /usr/bin/cmake --build /home/rodel/microstrain_inertial/build/microstrain_inertial_description -- -j16 -l16
+[0.055s] Invoking command in '/home/rodel/microstrain_inertial/build/microstrain_inertial_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rodel/microstrain_inertial/install/microstrain_inertial_rqt:/home/rodel/pipe_robot_ws/install/pipe_ui:/home/rodel/pipe_robot_ws/install/pipe_bringup:/home/rodel/pipe_robot_ws/install/pipe_viz:/home/rodel/pipe_robot_ws/install/pipe_rl:/home/rodel/pipe_robot_ws/install/pipe_can:/opt/ros/humble /usr/bin/cmake --install /home/rodel/microstrain_inertial/build/microstrain_inertial_description
+[0.060s] -- Install configuration: ""
+[0.060s] -- Execute custom install script
+[0.061s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/microstrain_inertial_description/urdf/cv5.urdf.xacro
+[0.061s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/microstrain_inertial_description/urdf/cv7.urdf.xacro
+[0.061s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/microstrain_inertial_description/urdf/gq7.urdf.xacro
+[0.061s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/microstrain_inertial_description/urdf/gv7.urdf.xacro
+[0.061s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/microstrain_inertial_description/urdf/gx5_15.urdf.xacro
+[0.061s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/microstrain_inertial_description/urdf/gx5_25.urdf.xacro
+[0.061s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/microstrain_inertial_description/urdf/gx5_45.urdf.xacro
+[0.061s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/microstrain_inertial_description/urdf/rtk.urdf.xacro
+[0.062s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/microstrain_inertial_description/meshes/cv5.stl
+[0.062s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/microstrain_inertial_description/meshes/cv7.stl
+[0.062s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/microstrain_inertial_description/meshes/gq7.stl
+[0.062s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/microstrain_inertial_description/meshes/gv7.stl
+[0.062s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/microstrain_inertial_description/meshes/gx5_15.stl
+[0.062s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/microstrain_inertial_description/meshes/gx5_25.stl
+[0.062s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/microstrain_inertial_description/meshes/gx5_45.stl
+[0.062s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/microstrain_inertial_description/meshes/rtk.stl
+[0.063s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/ament_index/resource_index/package_run_dependencies/microstrain_inertial_description
+[0.063s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/ament_index/resource_index/parent_prefix_path/microstrain_inertial_description
+[0.063s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/microstrain_inertial_description/environment/ament_prefix_path.sh
+[0.063s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/microstrain_inertial_description/environment/ament_prefix_path.dsv
+[0.063s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/microstrain_inertial_description/environment/path.sh
+[0.063s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/microstrain_inertial_description/environment/path.dsv
+[0.063s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/microstrain_inertial_description/local_setup.bash
+[0.063s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/microstrain_inertial_description/local_setup.sh
+[0.064s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/microstrain_inertial_description/local_setup.zsh
+[0.064s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/microstrain_inertial_description/local_setup.dsv
+[0.064s] -- Symlinking: /home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/microstrain_inertial_description/package.dsv
+[0.073s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/ament_index/resource_index/packages/microstrain_inertial_description
+[0.073s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/microstrain_inertial_description/cmake/microstrain_inertial_descriptionConfig.cmake
+[0.073s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/microstrain_inertial_description/cmake/microstrain_inertial_descriptionConfig-version.cmake
+[0.073s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_description/share/microstrain_inertial_description/package.xml
+[0.075s] Invoked command in '/home/rodel/microstrain_inertial/build/microstrain_inertial_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/rodel/microstrain_inertial/install/microstrain_inertial_rqt:/home/rodel/pipe_robot_ws/install/pipe_ui:/home/rodel/pipe_robot_ws/install/pipe_bringup:/home/rodel/pipe_robot_ws/install/pipe_viz:/home/rodel/pipe_robot_ws/install/pipe_rl:/home/rodel/pipe_robot_ws/install/pipe_can:/opt/ros/humble /usr/bin/cmake --install /home/rodel/microstrain_inertial/build/microstrain_inertial_description

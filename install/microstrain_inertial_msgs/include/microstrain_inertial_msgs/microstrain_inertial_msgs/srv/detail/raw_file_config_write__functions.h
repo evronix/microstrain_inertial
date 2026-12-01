@@ -1,0 +1,1 @@
+/home/rodel/microstrain_inertial/build/microstrain_inertial_msgs/rosidl_generator_c/microstrain_inertial_msgs/srv/detail/raw_file_config_write__functions.h

@@ -1,0 +1,1 @@
+/home/rodel/microstrain_inertial/build/microstrain_inertial_msgs/rosidl_typesupport_introspection_c/microstrain_inertial_msgs/msg/detail/mip_system_time_sync_status__rosidl_typesupport_introspection_c.h

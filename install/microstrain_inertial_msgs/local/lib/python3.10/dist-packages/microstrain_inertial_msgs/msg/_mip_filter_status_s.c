@@ -1,0 +1,1 @@
+/home/rodel/microstrain_inertial/build/microstrain_inertial_msgs/rosidl_generator_py/microstrain_inertial_msgs/msg/_mip_filter_status_s.c

@@ -1,0 +1,1 @@
+/home/rodel/microstrain_inertial/build/microstrain_inertial_msgs/rosidl_typesupport_fastrtps_c/microstrain_inertial_msgs/srv/detail/mip3dm_gpio_state_read__rosidl_typesupport_fastrtps_c.h

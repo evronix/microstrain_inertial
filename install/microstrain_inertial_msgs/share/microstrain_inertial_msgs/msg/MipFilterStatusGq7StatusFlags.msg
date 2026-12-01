@@ -1,0 +1,1 @@
+/home/rodel/microstrain_inertial/microstrain_inertial_msgs/microstrain_inertial_msgs_common/msg/MipFilterStatusGq7StatusFlags.msg

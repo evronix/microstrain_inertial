@@ -1,0 +1,258 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-b532421ac2500d4ddbb1.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						17,
+						18
+					]
+				},
+				{
+					"build" : "microstrain_inertial_msgs__py",
+					"jsonFile" : "directory-microstrain_inertial_msgs__py-0fe1fab8866d1067e68f.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/rodel/microstrain_inertial/build/microstrain_inertial_msgs/microstrain_inertial_msgs__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				},
+				{
+					"build" : "microstrain_inertial_msgs__rs",
+					"jsonFile" : "directory-microstrain_inertial_msgs__rs-ad4e61389a8471af0340.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/rodel/microstrain_inertial/build/microstrain_inertial_msgs/microstrain_inertial_msgs__rs",
+					"targetIndexes" : 
+					[
+						16
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2
+					],
+					"name" : "microstrain_inertial_msgs",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_microstrain_inertial_msgs_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_microstrain_inertial_msgs_egg-d33fdfb2229965a84db4.json",
+					"name" : "ament_cmake_python_build_microstrain_inertial_msgs_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_symlink_microstrain_inertial_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_symlink_microstrain_inertial_msgs-fa5afd0bd8938eeb89d4.json",
+					"name" : "ament_cmake_python_symlink_microstrain_inertial_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "microstrain_inertial_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-microstrain_inertial_msgs-dd5db54cc4d7fd0b9448.json",
+					"name" : "microstrain_inertial_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "microstrain_inertial_msgs__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-microstrain_inertial_msgs__cpp-5eaa85df757511ca6145.json",
+					"name" : "microstrain_inertial_msgs__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "microstrain_inertial_msgs__py::@3d7039e6d8ef545386a3",
+					"jsonFile" : "target-microstrain_inertial_msgs__py-11a9030ced53c38512a0.json",
+					"name" : "microstrain_inertial_msgs__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "microstrain_inertial_msgs__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-microstrain_inertial_msgs__rosidl_generator_c-5c2f412e2810ce264418.json",
+					"name" : "microstrain_inertial_msgs__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "microstrain_inertial_msgs__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-microstrain_inertial_msgs__rosidl_generator_py-fcd580555e602b90ee26.json",
+					"name" : "microstrain_inertial_msgs__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "microstrain_inertial_msgs__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-microstrain_inertial_msgs__rosidl_typesupport_c-a57bd6d61bf0bfea35e9.json",
+					"name" : "microstrain_inertial_msgs__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "microstrain_inertial_msgs__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-microstrain_inertial_msgs__rosidl_typesupport_c__pyext-7052200743c9cf17f331.json",
+					"name" : "microstrain_inertial_msgs__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "microstrain_inertial_msgs__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-microstrain_inertial_msgs__rosidl_typesupport_cpp-017a9eaf3eaa71a29e34.json",
+					"name" : "microstrain_inertial_msgs__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "microstrain_inertial_msgs__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-microstrain_inertial_msgs__rosidl_typesupport_fastrtps_c-0460654e990e0656addd.json",
+					"name" : "microstrain_inertial_msgs__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "microstrain_inertial_msgs__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-microstrain_inertial_msgs__rosidl_typesupport_fastrtps_c__pyext-3e62c65027d5a7485f45.json",
+					"name" : "microstrain_inertial_msgs__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "microstrain_inertial_msgs__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-microstrain_inertial_msgs__rosidl_typesupport_fastrtps_cpp-cfcf499dd9dc4f4fe70a.json",
+					"name" : "microstrain_inertial_msgs__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "microstrain_inertial_msgs__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-microstrain_inertial_msgs__rosidl_typesupport_introspection_c-25dc0309618e9e14592d.json",
+					"name" : "microstrain_inertial_msgs__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "microstrain_inertial_msgs__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-microstrain_inertial_msgs__rosidl_typesupport_introspection_c__pyext-361f1787895c1465375a.json",
+					"name" : "microstrain_inertial_msgs__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "microstrain_inertial_msgs__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-microstrain_inertial_msgs__rosidl_typesupport_introspection_cpp-8e0e2cab6cc14e858d96.json",
+					"name" : "microstrain_inertial_msgs__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "microstrain_inertial_msgs__rs::@e0b36591c8f9336c5b9a",
+					"jsonFile" : "target-microstrain_inertial_msgs__rs-0af2cdfbc3b695654787.json",
+					"name" : "microstrain_inertial_msgs__rs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "microstrain_inertial_msgs_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-microstrain_inertial_msgs_uninstall-289c7233198808597628.json",
+					"name" : "microstrain_inertial_msgs_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-a43f383bf1cf487e99c6.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/rodel/microstrain_inertial/build/microstrain_inertial_msgs",
+		"source" : "/home/rodel/microstrain_inertial/microstrain_inertial_msgs"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

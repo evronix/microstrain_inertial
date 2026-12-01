@@ -1,0 +1,15 @@
+/**:
+  ros__parameters:
+    port: "/dev/serial/by-id/usb-Lord_Microstrain_Lord_Inertial_Sensor_0000_6287.235078-if00"
+    # ttyACM 번호는 꽂는 순서마다 바뀐다. CANable 4개가 ACM0~3 을 먼저
+    # 차지하면 IMU 가 ACM4 로 밀리고, ACM0 은 slcand 가 잡고 있어
+    # "Device or resource busy" 로 실패한다. by-id 는 장치 고유라 안 바뀐다.
+    baudrate: 921600
+
+    timestamp_source: 0
+
+    filter_pps_source: 0
+    filter_declination_source: 1
+    filter_declination: 0.0
+    filter_heading_source: 0
+    imu_data_rate: 200

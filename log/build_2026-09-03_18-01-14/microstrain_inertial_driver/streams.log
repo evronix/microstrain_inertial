@@ -1,0 +1,110 @@
+[0.009s] Invoking command in '/home/rodel/microstrain_inertial/build/microstrain_inertial_driver': CMAKE_PREFIX_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs:/home/rodel/microstrain_inertial/install/microstrain_inertial_examples:/home/rodel/microstrain_inertial/install/microstrain_inertial_driver:/home/rodel/microstrain_inertial/install/microstrain_inertial_description:/home/rodel/microstrain_inertial/install/microstrain_inertial_rqt:/home/rodel/pipe_robot_ws/install/pipe_ui:/home/rodel/pipe_robot_ws/install/pipe_bringup:/home/rodel/pipe_robot_ws/install/pipe_viz:/home/rodel/pipe_robot_ws/install/pipe_rl:/home/rodel/pipe_robot_ws/install/pipe_can:/opt/ros/humble /usr/bin/cmake --build /home/rodel/microstrain_inertial/build/microstrain_inertial_driver -- -j16 -l16
+[0.060s] [35m[1mConsolidate compiler generated dependencies of target mip[0m
+[0.087s] [  5%] [32mBuilding C object microstrain_inertial_driver_common/mip_sdk/CMakeFiles/mip.dir/src/mip/definitions/commands_3dm.c.o[0m
+[0.087s] [  5%] [32mBuilding C object microstrain_inertial_driver_common/mip_sdk/CMakeFiles/mip.dir/src/mip/definitions/commands_rtk.c.o[0m
+[0.089s] [  6%] [32mBuilding C object microstrain_inertial_driver_common/mip_sdk/CMakeFiles/mip.dir/src/mip/definitions/commands_gnss.c.o[0m
+[0.089s] [  9%] [32mBuilding C object microstrain_inertial_driver_common/mip_sdk/CMakeFiles/mip.dir/src/mip/definitions/data_shared.c.o[0m
+[0.089s] [  6%] [32mBuilding C object microstrain_inertial_driver_common/mip_sdk/CMakeFiles/mip.dir/src/mip/definitions/commands_base.c.o[0m
+[0.093s] [ 10%] [32mBuilding C object microstrain_inertial_driver_common/mip_sdk/CMakeFiles/mip.dir/src/mip/definitions/commands_filter.c.o[0m
+[0.094s] [ 11%] [32mBuilding C object microstrain_inertial_driver_common/mip_sdk/CMakeFiles/mip.dir/src/mip/definitions/data_gnss.c.o[0m
+[0.094s] [ 11%] [32mBuilding C object microstrain_inertial_driver_common/mip_sdk/CMakeFiles/mip.dir/src/mip/definitions/data_filter.c.o[0m
+[0.094s] [ 14%] [32mBuilding C object microstrain_inertial_driver_common/mip_sdk/CMakeFiles/mip.dir/src/mip/definitions/data_system.c.o[0m
+[0.094s] [ 14%] [32mBuilding C object microstrain_inertial_driver_common/mip_sdk/CMakeFiles/mip.dir/src/mip/definitions/commands_system.c.o[0m
+[0.094s] [ 15%] [32mBuilding C object microstrain_inertial_driver_common/mip_sdk/CMakeFiles/mip.dir/src/mip/definitions/commands_aiding.c.o[0m
+[0.094s] [ 15%] [32mBuilding C object microstrain_inertial_driver_common/mip_sdk/CMakeFiles/mip.dir/src/mip/definitions/data_sensor.c.o[0m
+[0.094s] [ 17%] [32mBuilding CXX object microstrain_inertial_driver_common/mip_sdk/CMakeFiles/mip.dir/src/mip/definitions/commands_3dm.cpp.o[0m
+[0.100s] [ 18%] [32mBuilding CXX object microstrain_inertial_driver_common/mip_sdk/CMakeFiles/mip.dir/src/mip/definitions/commands_gnss.cpp.o[0m
+[0.100s] [ 19%] [32mBuilding CXX object microstrain_inertial_driver_common/mip_sdk/CMakeFiles/mip.dir/src/mip/definitions/commands_filter.cpp.o[0m
+[0.104s] [ 21%] [32mBuilding CXX object microstrain_inertial_driver_common/mip_sdk/CMakeFiles/mip.dir/src/mip/definitions/commands_base.cpp.o[0m
+[0.184s] [ 22%] [32mBuilding CXX object microstrain_inertial_driver_common/mip_sdk/CMakeFiles/mip.dir/src/mip/definitions/commands_aiding.cpp.o[0m
+[0.188s] [ 23%] [32mBuilding CXX object microstrain_inertial_driver_common/mip_sdk/CMakeFiles/mip.dir/src/mip/definitions/commands_rtk.cpp.o[0m
+[0.189s] [ 25%] [32mBuilding CXX object microstrain_inertial_driver_common/mip_sdk/CMakeFiles/mip.dir/src/mip/definitions/commands_system.cpp.o[0m
+[0.213s] [ 26%] [32mBuilding CXX object microstrain_inertial_driver_common/mip_sdk/CMakeFiles/mip.dir/src/mip/definitions/data_filter.cpp.o[0m
+[0.222s] [ 27%] [32mBuilding CXX object microstrain_inertial_driver_common/mip_sdk/CMakeFiles/mip.dir/src/mip/definitions/data_gnss.cpp.o[0m
+[0.228s] [ 28%] [32mBuilding CXX object microstrain_inertial_driver_common/mip_sdk/CMakeFiles/mip.dir/src/mip/definitions/data_sensor.cpp.o[0m
+[0.240s] [ 30%] [32mBuilding CXX object microstrain_inertial_driver_common/mip_sdk/CMakeFiles/mip.dir/src/mip/definitions/data_shared.cpp.o[0m
+[0.350s] [ 31%] [32mBuilding CXX object microstrain_inertial_driver_common/mip_sdk/CMakeFiles/mip.dir/src/mip/definitions/data_system.cpp.o[0m
+[0.417s] [ 32%] [32mBuilding C object microstrain_inertial_driver_common/mip_sdk/CMakeFiles/mip.dir/src/mip/mip_interface.c.o[0m
+[0.508s] [ 34%] [32mBuilding CXX object microstrain_inertial_driver_common/mip_sdk/CMakeFiles/mip.dir/src/mip/mip_device.cpp.o[0m
+[0.528s] [ 35%] [32mBuilding C object microstrain_inertial_driver_common/mip_sdk/CMakeFiles/mip.dir/src/mip/mip_cmdqueue.c.o[0m
+[0.535s] [ 36%] [32mBuilding C object microstrain_inertial_driver_common/mip_sdk/CMakeFiles/mip.dir/src/mip/mip_dispatch.c.o[0m
+[0.559s] [ 38%] [32mBuilding C object microstrain_inertial_driver_common/mip_sdk/CMakeFiles/mip.dir/src/mip/mip_field.c.o[0m
+[0.573s] [ 39%] [32mBuilding C object microstrain_inertial_driver_common/mip_sdk/CMakeFiles/mip.dir/src/mip/mip_packet.c.o[0m
+[0.636s] [ 40%] [32mBuilding C object microstrain_inertial_driver_common/mip_sdk/CMakeFiles/mip.dir/src/mip/mip_parser.c.o[0m
+[0.675s] [ 42%] [32mBuilding C object microstrain_inertial_driver_common/mip_sdk/CMakeFiles/mip.dir/src/mip/mip_result.c.o[0m
+[0.675s] [ 43%] [32mBuilding C object microstrain_inertial_driver_common/mip_sdk/CMakeFiles/mip.dir/src/mip/definitions/common.c.o[0m
+[0.700s] [ 44%] [32mBuilding C object microstrain_inertial_driver_common/mip_sdk/CMakeFiles/mip.dir/src/mip/definitions/descriptors.c.o[0m
+[0.701s] [ 46%] [32mBuilding C object microstrain_inertial_driver_common/mip_sdk/CMakeFiles/mip.dir/src/mip/mip_logging.c.o[0m
+[0.721s] [ 47%] [32mBuilding C object microstrain_inertial_driver_common/mip_sdk/CMakeFiles/mip.dir/src/mip/utils/byte_ring.c.o[0m
+[0.748s] [ 48%] [32mBuilding C object microstrain_inertial_driver_common/mip_sdk/CMakeFiles/mip.dir/src/mip/utils/serialization.c.o[0m
+[0.756s] [ 50%] [32mBuilding C object microstrain_inertial_driver_common/mip_sdk/CMakeFiles/mip.dir/src/mip/utils/serial_port.c.o[0m
+[0.783s] [ 51%] [32mBuilding C object microstrain_inertial_driver_common/mip_sdk/CMakeFiles/mip.dir/src/mip/utils/tcp_socket.c.o[0m
+[0.791s] [ 52%] [32mBuilding CXX object microstrain_inertial_driver_common/mip_sdk/CMakeFiles/mip.dir/src/mip/platform/serial_connection.cpp.o[0m
+[0.803s] [ 53%] [32mBuilding CXX object microstrain_inertial_driver_common/mip_sdk/CMakeFiles/mip.dir/src/mip/platform/tcp_connection.cpp.o[0m
+[0.811s] [ 55%] [32mBuilding C object microstrain_inertial_driver_common/mip_sdk/CMakeFiles/mip.dir/src/mip/extras/device_models.c.o[0m
+[0.839s] [ 56%] [32mBuilding CXX object microstrain_inertial_driver_common/mip_sdk/CMakeFiles/mip.dir/src/mip/extras/scope_helper.cpp.o[0m
+[0.842s] [ 57%] [32mBuilding CXX object microstrain_inertial_driver_common/mip_sdk/CMakeFiles/mip.dir/src/mip/extras/recording_connection.cpp.o[0m
+[0.846s] [ 59%] [32mBuilding CXX object microstrain_inertial_driver_common/mip_sdk/CMakeFiles/mip.dir/src/mip/extras/version.cpp.o[0m
+[2.142s] [ 60%] [32m[1mLinking CXX static library libmip.a[0m
+[2.236s] [ 60%] Built target mip
+[2.265s] [35m[1mConsolidate compiler generated dependencies of target microstrain_inertial_driver_lifecycle_node[0m
+[2.265s] [35m[1mConsolidate compiler generated dependencies of target microstrain_inertial_driver_node[0m
+[2.357s] [ 61%] [32mBuilding CXX object CMakeFiles/microstrain_inertial_driver_lifecycle_node.dir/src/microstrain_inertial_driver_lifecycle.cpp.o[0m
+[2.358s] [ 63%] [32mBuilding CXX object CMakeFiles/microstrain_inertial_driver_node.dir/src/microstrain_inertial_driver.cpp.o[0m
+[2.358s] [ 64%] [32mBuilding CXX object CMakeFiles/microstrain_inertial_driver_lifecycle_node.dir/microstrain_inertial_driver_common/src/subscribers.cpp.o[0m
+[2.359s] [ 65%] [32mBuilding CXX object CMakeFiles/microstrain_inertial_driver_node.dir/microstrain_inertial_driver_common/src/subscribers.cpp.o[0m
+[2.359s] [ 67%] [32mBuilding CXX object CMakeFiles/microstrain_inertial_driver_node.dir/microstrain_inertial_driver_common/src/publishers.cpp.o[0m
+[2.359s] [ 69%] [32mBuilding CXX object CMakeFiles/microstrain_inertial_driver_node.dir/src/microstrain_inertial_driver_node.cpp.o[0m
+[2.360s] [ 71%] [32mBuilding CXX object CMakeFiles/microstrain_inertial_driver_node.dir/microstrain_inertial_driver_common/src/node_common.cpp.o[0m
+[2.360s] [ 72%] [32mBuilding CXX object CMakeFiles/microstrain_inertial_driver_lifecycle_node.dir/microstrain_inertial_driver_common/src/publishers.cpp.o[0m
+[2.360s] [ 68%] [32mBuilding CXX object CMakeFiles/microstrain_inertial_driver_lifecycle_node.dir/src/microstrain_inertial_driver_lifecycle_node.cpp.o[0m
+[2.365s] [ 73%] [32mBuilding CXX object CMakeFiles/microstrain_inertial_driver_lifecycle_node.dir/microstrain_inertial_driver_common/src/services.cpp.o[0m
+[2.369s] [ 76%] [32mBuilding CXX object CMakeFiles/microstrain_inertial_driver_node.dir/microstrain_inertial_driver_common/src/services.cpp.o[0m
+[2.369s] [ 76%] [32mBuilding CXX object CMakeFiles/microstrain_inertial_driver_lifecycle_node.dir/microstrain_inertial_driver_common/src/config.cpp.o[0m
+[2.369s] [ 77%] [32mBuilding CXX object CMakeFiles/microstrain_inertial_driver_lifecycle_node.dir/microstrain_inertial_driver_common/src/node_common.cpp.o[0m
+[2.370s] [ 78%] [32mBuilding CXX object CMakeFiles/microstrain_inertial_driver_lifecycle_node.dir/microstrain_inertial_driver_common/src/utils/clock_bias_monitor.cpp.o[0m
+[2.384s] [ 80%] [32mBuilding CXX object CMakeFiles/microstrain_inertial_driver_lifecycle_node.dir/microstrain_inertial_driver_common/src/utils/mappings/mip_mapping.cpp.o[0m
+[2.385s] [ 81%] [32mBuilding CXX object CMakeFiles/microstrain_inertial_driver_node.dir/microstrain_inertial_driver_common/src/config.cpp.o[0m
+[12.260s] [ 82%] [32mBuilding CXX object CMakeFiles/microstrain_inertial_driver_node.dir/microstrain_inertial_driver_common/src/utils/clock_bias_monitor.cpp.o[0m
+[13.568s] [ 84%] [32mBuilding CXX object CMakeFiles/microstrain_inertial_driver_lifecycle_node.dir/microstrain_inertial_driver_common/src/utils/mappings/mip_publisher_mapping.cpp.o[0m
+[22.721s] [ 85%] [32mBuilding CXX object CMakeFiles/microstrain_inertial_driver_lifecycle_node.dir/microstrain_inertial_driver_common/src/utils/mip/ros_mip_device.cpp.o[0m
+[24.595s] [ 86%] [32mBuilding CXX object CMakeFiles/microstrain_inertial_driver_node.dir/microstrain_inertial_driver_common/src/utils/mappings/mip_mapping.cpp.o[0m
+[26.690s] [ 88%] [32mBuilding CXX object CMakeFiles/microstrain_inertial_driver_node.dir/microstrain_inertial_driver_common/src/utils/mappings/mip_publisher_mapping.cpp.o[0m
+[28.797s] [ 89%] [32mBuilding CXX object CMakeFiles/microstrain_inertial_driver_node.dir/microstrain_inertial_driver_common/src/utils/mip/ros_mip_device.cpp.o[0m
+[32.152s] [ 90%] [32mBuilding CXX object CMakeFiles/microstrain_inertial_driver_node.dir/microstrain_inertial_driver_common/src/utils/mip/ros_mip_device_main.cpp.o[0m
+[32.286s] [ 92%] [32mBuilding CXX object CMakeFiles/microstrain_inertial_driver_lifecycle_node.dir/microstrain_inertial_driver_common/src/utils/mip/ros_mip_device_main.cpp.o[0m
+[32.514s] [ 93%] [32mBuilding CXX object CMakeFiles/microstrain_inertial_driver_lifecycle_node.dir/microstrain_inertial_driver_common/src/utils/mip/ros_mip_device_aux.cpp.o[0m
+[32.985s] [ 94%] [32mBuilding CXX object CMakeFiles/microstrain_inertial_driver_lifecycle_node.dir/microstrain_inertial_driver_common/src/utils/mip/ros_connection.cpp.o[0m
+[33.998s] [ 96%] [32mBuilding CXX object CMakeFiles/microstrain_inertial_driver_node.dir/microstrain_inertial_driver_common/src/utils/mip/ros_mip_device_aux.cpp.o[0m
+[34.346s] [ 97%] [32mBuilding CXX object CMakeFiles/microstrain_inertial_driver_node.dir/microstrain_inertial_driver_common/src/utils/mip/ros_connection.cpp.o[0m
+[58.168s] [ 98%] [32m[1mLinking CXX executable microstrain_inertial_driver_node[0m
+[58.378s] [100%] [32m[1mLinking CXX executable microstrain_inertial_driver_lifecycle_node[0m
+[62.466s] [100%] Built target microstrain_inertial_driver_node
+[62.590s] [100%] Built target microstrain_inertial_driver_lifecycle_node
+[62.604s] Invoked command in '/home/rodel/microstrain_inertial/build/microstrain_inertial_driver' returned '0': CMAKE_PREFIX_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs:/home/rodel/microstrain_inertial/install/microstrain_inertial_examples:/home/rodel/microstrain_inertial/install/microstrain_inertial_driver:/home/rodel/microstrain_inertial/install/microstrain_inertial_description:/home/rodel/microstrain_inertial/install/microstrain_inertial_rqt:/home/rodel/pipe_robot_ws/install/pipe_ui:/home/rodel/pipe_robot_ws/install/pipe_bringup:/home/rodel/pipe_robot_ws/install/pipe_viz:/home/rodel/pipe_robot_ws/install/pipe_rl:/home/rodel/pipe_robot_ws/install/pipe_can:/opt/ros/humble /usr/bin/cmake --build /home/rodel/microstrain_inertial/build/microstrain_inertial_driver -- -j16 -l16
+[62.606s] Invoking command in '/home/rodel/microstrain_inertial/build/microstrain_inertial_driver': CMAKE_PREFIX_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs:/home/rodel/microstrain_inertial/install/microstrain_inertial_examples:/home/rodel/microstrain_inertial/install/microstrain_inertial_driver:/home/rodel/microstrain_inertial/install/microstrain_inertial_description:/home/rodel/microstrain_inertial/install/microstrain_inertial_rqt:/home/rodel/pipe_robot_ws/install/pipe_ui:/home/rodel/pipe_robot_ws/install/pipe_bringup:/home/rodel/pipe_robot_ws/install/pipe_viz:/home/rodel/pipe_robot_ws/install/pipe_rl:/home/rodel/pipe_robot_ws/install/pipe_can:/opt/ros/humble /usr/bin/cmake --install /home/rodel/microstrain_inertial/build/microstrain_inertial_driver
+[62.614s] -- Install configuration: ""
+[62.615s] -- Execute custom install script
+[62.615s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_driver/share/ament_index/resource_index/package_run_dependencies/microstrain_inertial_driver
+[62.615s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_driver/share/ament_index/resource_index/parent_prefix_path/microstrain_inertial_driver
+[62.615s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_driver/share/microstrain_inertial_driver/environment/ament_prefix_path.sh
+[62.616s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_driver/share/microstrain_inertial_driver/environment/ament_prefix_path.dsv
+[62.616s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_driver/share/microstrain_inertial_driver/environment/path.sh
+[62.616s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_driver/share/microstrain_inertial_driver/environment/path.dsv
+[62.616s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_driver/share/microstrain_inertial_driver/local_setup.bash
+[62.616s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_driver/share/microstrain_inertial_driver/local_setup.sh
+[62.616s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_driver/share/microstrain_inertial_driver/local_setup.zsh
+[62.616s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_driver/share/microstrain_inertial_driver/local_setup.dsv
+[62.616s] -- Symlinking: /home/rodel/microstrain_inertial/install/microstrain_inertial_driver/share/microstrain_inertial_driver/package.dsv
+[62.626s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_driver/share/ament_index/resource_index/packages/microstrain_inertial_driver
+[62.626s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_driver/share/microstrain_inertial_driver/cmake/ament_cmake_export_dependencies-extras.cmake
+[62.626s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_driver/share/microstrain_inertial_driver/cmake/microstrain_inertial_driverConfig.cmake
+[62.626s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_driver/share/microstrain_inertial_driver/cmake/microstrain_inertial_driverConfig-version.cmake
+[62.626s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_driver/share/microstrain_inertial_driver/package.xml
+[62.627s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_driver/lib/microstrain_inertial_driver/microstrain_inertial_driver_lifecycle_node
+[62.627s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_driver/lib/microstrain_inertial_driver/microstrain_inertial_driver_node
+[62.628s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_driver/share/microstrain_inertial_driver/launch/microstrain_launch.py
+[62.628s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_driver/share/microstrain_inertial_driver/launch/microstrain_lifecycle_launch.py
+[62.628s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_driver/share/microstrain_inertial_driver/config/empty.yml
+[62.628s] -- Up-to-date symlink: /home/rodel/microstrain_inertial/install/microstrain_inertial_driver/share/microstrain_inertial_driver/microstrain_inertial_driver_common/config/params.yml
+[62.630s] Invoked command in '/home/rodel/microstrain_inertial/build/microstrain_inertial_driver' returned '0': CMAKE_PREFIX_PATH=/home/rodel/microstrain_inertial/install/microstrain_inertial_msgs:/home/rodel/microstrain_inertial/install/microstrain_inertial_examples:/home/rodel/microstrain_inertial/install/microstrain_inertial_driver:/home/rodel/microstrain_inertial/install/microstrain_inertial_description:/home/rodel/microstrain_inertial/install/microstrain_inertial_rqt:/home/rodel/pipe_robot_ws/install/pipe_ui:/home/rodel/pipe_robot_ws/install/pipe_bringup:/home/rodel/pipe_robot_ws/install/pipe_viz:/home/rodel/pipe_robot_ws/install/pipe_rl:/home/rodel/pipe_robot_ws/install/pipe_can:/opt/ros/humble /usr/bin/cmake --install /home/rodel/microstrain_inertial/build/microstrain_inertial_driver

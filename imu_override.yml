@@ -1,0 +1,17 @@
+/**:
+  ros__parameters:
+    # ---- 필터(EKF) 데이터 publish 활성화 ----
+    publish_filter: true
+
+    # ---- 필터 자세/각속도/가속도 스트림 rate (Hz). 0이면 안 나옴 ----
+    filter_data_rate: 100          # 전체 filter 기본 rate
+    # 개별 항목 rate (드라이버 버전에 따라 이름이 있을 수 있음. 있으면 켜짐)
+    filter_attitude_quaternion_data_rate: 100
+    filter_comp_angular_rate_data_rate: 100
+    filter_comp_accel_data_rate: 100
+
+    # ---- 프레임: ROS 표준 ENU 쓰려면 true (sim이 z-up이면 권장) ----
+    use_enu_frame: true
+
+    # ---- device_setup: 드라이버가 위 rate를 실제로 장비에 설정하도록 ----
+    device_setup: true
